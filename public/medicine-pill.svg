@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 24" width="60" height="24">
+  <!-- Pill Container Clip -->
+  <g>
+    <!-- Left Half (Teal) -->
+    <path d="M 12,0 H 30 V 24 H 12 C 5.37,24 0,18.63 0,12 C 0,5.37 5.37,0 12,0 Z" fill="#2A9D8F" />
+    
+    <!-- Right Half (Accent Orange) -->
+    <path d="M 30,0 H 48 C 54.63,0 60,5.37 60,12 C 60,18.63 54.63,24 48,24 H 30 Z" fill="#FF6B35" />
+    
+    <!-- Highlight Overlay for 3D/Glossy Look -->
+    <path d="M 6,4 H 54 C 57,4 58,6 58,8 H 2 C 2,6 3,4 6,4 Z" fill="#FFFFFF" fill-opacity="0.25" />
+    
+    <!-- Center Band Shadow -->
+    <rect x="29" y="0" width="2" height="24" fill="#1A1A2E" fill-opacity="0.15" />
+    
+    <!-- Medicine Cross Symbol (Left Half) -->
+    <path d="M 15 9 H 19 V 15 H 15 Z" fill="#FFFFFF" opacity="0.8" />
+    <path d="M 17 7 H 17 V 17 H 17 Z" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+  </g>
+</svg>

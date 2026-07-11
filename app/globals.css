@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #2A9D8F;
+  --color-brand-primary-dark: #1A7A6E;
+  --color-brand-primary-light: #3DB8A9;
+  --color-brand-accent: #FF6B35;
+  --color-brand-accent-dark: #E0531F;
+  --color-brand-bg-alt: #F0FAFA;
+  --color-brand-charcoal: #1A1A2E;
+  --color-brand-muted: #6B7280;
+  --color-brand-whatsapp: #25D366;
+  
+  --font-sans: var(--font-jakarta), var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1A1A2E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F0FAFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3DB8A9;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2A9D8F;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-panel-dark {
+  background: rgba(26, 26, 46, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Pulsing text glow keyframe for CTAs */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+/* Shifting gradient background keyframes */
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 10s ease infinite;
+}
+
+/* SVG Motion Path Setup */
+.scooter-follow-path {
+  offset-rotate: 0deg; /* keep orientation vertical/flipped manually or use auto */
+  will-change: offset-distance;
+}
+
+/* Slow spin for icon badges */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+/* Hide scroll-scooter on devices where motion is reduced */
+@media (prefers-reduced-motion: reduce) {
+  .scooter-follow-path,
+  #scooter-path {
+    display: none !important;
+  }
+}
