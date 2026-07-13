@@ -112,7 +112,7 @@ export default function Hero() {
       {/* Header / Navigation Bar */}
       <header className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between">
         <Link href="/">
-          <img src="/logo.svg" alt="Medilife Logo" className="h-12 w-auto cursor-pointer" />
+          <img src="/logo.png" alt="Medilife Logo" className="h-12 w-auto cursor-pointer" />
         </Link>
         
         {/* Desktop Nav */}

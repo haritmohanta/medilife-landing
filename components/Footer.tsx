@@ -15,7 +15,7 @@ export default function Footer() {
           {/* Brand Info Column */}
           <div className="space-y-4 md:col-span-2">
             <Link href="/" className="inline-block bg-white p-2 rounded-2xl">
-              <img src="/logo.svg" alt="Medilife Logo" className="h-10 w-auto" />
+              <img src="/logo.png" alt="Medilife Logo" className="h-10 w-auto" />
             </Link>
             <p className="text-gray-400 text-sm max-w-sm font-medium leading-relaxed">
               Partnering with neighborhood retail pharmacies to deliver authentic medicines to your doorstep in 10 minutes. Reimagining healthcare accessibility.

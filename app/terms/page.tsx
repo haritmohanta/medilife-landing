@@ -9,7 +9,7 @@ export default function TermsAndConditions() {
         {/* Navigation & Logo Header */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-gray-100 pb-8 mb-8 gap-4">
           <Link href="/">
-            <img src="/logo.svg" alt="Medilife Logo" className="h-12 w-auto cursor-pointer" />
+            <img src="/logo.png" alt="Medilife Logo" className="h-12 w-auto cursor-pointer" />
           </Link>
           <Link
             href="/"
